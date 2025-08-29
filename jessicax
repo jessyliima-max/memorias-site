@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Minhas Memórias</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #fafafa;
+      margin: 0;
+      padding: 0;
+      line-height: 1.6;
+    }
+    header {
+      background: #6a4c93;
+      color: #fff;
+      padding: 1.5rem;
+      text-align: center;
+    }
+    nav {
+      background: #593780;
+      padding: 0.5rem;
+      text-align: center;
+    }
+    nav a {
+      color: #fff;
+      margin: 0 10px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .container {
+      width: 90%;
+      max-width: 900px;
+      margin: 20px auto;
+      background: #fff;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    .memory {
+      margin-bottom: 30px;
+    }
+    .memory h2 {
+      color: #6a4c93;
+    }
+    .memory img {
+      max-width: 100%;
+      border-radius: 8px;
+      margin-top: 10px;
+    }
+    .timeline {
+      position: relative;
+      margin: 20px 0;
+      padding: 20px 0;
+      border-left: 3px solid #6a4c93;
+    }
+    .timeline-event {
+      margin: 20px 0;
+      padding-left: 20px;
+      position: relative;
+    }
+    .timeline-event::before {
+      content: "";
+      position: absolute;
+      left: -10px;
+      top: 10px;
+      width: 15px;
+      height: 15px;
+      background: #6a4c93;
+      border-radius: 50%;
+    }
+    .timeline-event h3 {
+      margin: 0;
+      color: #6a4c93;
+    }
+    footer {
+      text-align: center;
+      padding: 15px;
+      background: #6a4c93;
+      color: #fff;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Minhas Memórias</h1>
+    <p>Um espaço para guardar momentos especiais</p>
+  </header>
+
+  <nav>
+    <a href="#inicio">Início</a>
+    <a href="#memorias">Memórias</a>
+    <a href="#linha-do-tempo">Linha do Tempo</a>
+    <a href="#sobre">Sobre mim</a>
+  </nav>
+
+  <div class="container" id="inicio">
+    <h2>Bem-vindo(a)!</h2>
+    <p>Aqui compartilho momentos importantes da minha vida. Fotos, histórias e lembranças que quero guardar e revisitar sempre que quiser.</p>
+  </div>
+
+  <div class="container" id="memorias">
+    <div class="memory">
+      <h2>🌸 Minha primeira memória</h2>
+      <p>Escreva aqui um texto sobre esse momento especial. Pode ser um acontecimento marcante, uma viagem, uma festa ou algo que queira guardar.</p>
+      <img src="https://via.placeholder.com/800x400" alt="Foto de memória">
+    </div>
+
+    <div class="memory">
+      <h2>🎉 Outra lembrança</h2>
+      <p>Mais uma memória registrada para não ser esquecida.</p>
+      <img src="https://via.placeholder.com/800x400" alt="Foto de memória">
+    </div>
+  </div>
+
+  <div class="container" id="linha-do-tempo">
+    <h2>Minha Linha do Tempo</h2>
+    <div class="timeline">
+      <div class="timeline-event">
+        <h3>2005 - Primeira viagem</h3>
+        <p>Foi a primeira vez que viajei para a praia com minha família. Um momento inesquecível!</p>
+      </div>
+      <div class="timeline-event">
+        <h3>2012 - Conquista especial</h3>
+        <p>Nesse ano alcancei uma conquista importante que marcou a minha vida.</p>
+      </div>
+      <div class="timeline-event">
+        <h3>2020 - Um novo começo</h3>
+        <p>O ano em que iniciei uma nova fase cheia de aprendizados e desafios.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="container" id="sobre">
+    <h2>Sobre mim</h2>
+    <p>Escreva aqui uma pequena apresentação sobre você, seus sonhos e por que decidiu criar este espaço de memórias.</p>
+  </div>
+
+  <footer>
+    <p>✨ Criado com carinho ✨</p>
+  </footer>
+</body>
+</html>
